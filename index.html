@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cold Front | All-over camo hoodies</title>
-<meta name="description" content="All-over camo hoodies in 14 colorways, printed when you order and shipped to your door.">
+<meta name="description" content="All-over camo hoodies in 16 colorways, printed when you order and shipped to your door.">
 <meta property="og:title" content="Cold Front camo hoodies">
-<meta property="og:description" content="14 colorways. Printed when you order, shipped to your door.">
+<meta property="og:description" content="16 colorways. Printed when you order, shipped to your door.">
 <meta property="og:image" content="img/hoodie-mostly-black.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -100,7 +100,7 @@ button, input { font: inherit; color: inherit; }
 .picked span { color: var(--steel); font-family: var(--body); font-weight: 500; font-size: 1rem; }
 .chips {
   display: grid;
-  grid-template-columns: repeat(7, 44px);
+  grid-template-columns: repeat(8, 44px);
   gap: 8px;
   margin-bottom: 28px;
 }
@@ -314,7 +314,7 @@ legend { font-weight: 600; margin-bottom: 10px; padding: 0; }
 }
 @media (max-width: 520px) {
   .top nav { gap: 14px; font-size: .95rem; }
-  .chips { grid-template-columns: repeat(7, 1fr); gap: 6px; }
+  .chips { grid-template-columns: repeat(8, 1fr); gap: 6px; }
   .chip { width: 100%; height: auto; aspect-ratio: 1; }
   .card .name { font-size: 1.1rem; }
   section { padding-block: 56px; }
@@ -342,7 +342,7 @@ legend { font-weight: 600; margin-bottom: 10px; padding: 0; }
   <div class="wrap hero">
     <div>
       <h1 class="wordmark" id="wordmark">Cold<br>Front</h1>
-      <p class="lede">All-over camo hoodies in 14 colorways. Each one is printed when you order it and shipped to your door for free.</p>
+      <p class="lede">All-over camo hoodies in 16 colorways. Each one is printed when you order it and shipped to your door for free.</p>
       <p class="picked" id="picked">Mostly Black <span id="pickedPrice"></span></p>
       <div class="chips" id="chips" role="group" aria-label="Choose a colorway"></div>
       <button class="btn" id="heroOrder" type="button">Choose your size</button>
@@ -355,7 +355,7 @@ legend { font-weight: 600; margin-bottom: 10px; padding: 0; }
   <section id="shop" class="wrap">
     <div class="shop-head">
       <div>
-        <h2>Shop all 14</h2>
+        <h2>Shop all 16</h2>
         <p class="sub">Same cut and pattern, different colors. Tap one to pick your size.</p>
       </div>
       <div class="filters" id="filters" role="group" aria-label="Filter colorways">
@@ -478,7 +478,9 @@ var DESIGNS = [
   { slug: "hot-pink", name: "Hot Pink", tone: "bright" },
   { slug: "teal", name: "Teal", tone: "bright" },
   { slug: "red-black", name: "Red & Black", tone: "bright" },
-  { slug: "burgundy", name: "Burgundy", tone: "dark" }
+  { slug: "burgundy", name: "Burgundy", tone: "dark" },
+  { slug: "sky-blue", name: "Sky Blue", tone: "bright" },
+  { slug: "gold", name: "Gold", tone: "bright" }
 ];
 
 (function () {
